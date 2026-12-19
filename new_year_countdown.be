@@ -1,7 +1,7 @@
 # @name New Year Countdown
 # @desc New Year countdown & fireworks
-# @author Custom Flow & Benjen Zareth
-# @version 1.2
+# @author Benjen Zareth
+# @version 1.0
 # @config blink bool "Blinking colon" default=false
 # @config demo bool "Demo mode" default=false
 # @config showdays number "Anzeigen ab x Tagen vorher (0 = immer)" default=30 min=0 max=365 unit=days
